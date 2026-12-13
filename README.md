@@ -1,4 +1,5 @@
-<img width="553" height="309" alt="Неоновая змея и сакура_ МЕРЗОСТЬ сияет" src="https://github.com/user-attachments/assets/89b0f746-e7c5-4f46-be96-f88af8eea823" />
+<img width="1200" height="400" alt="Неоновая змея и сакура_ МЕРЗОСТЬ сияет(1)" src="https://github.com/user-attachments/assets/3e0e5524-109e-4358-bc90-cf8ea04f203f" />
+
 
 # Hey, I'm MERZOST 🐍
 
