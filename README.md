@@ -1,4 +1,4 @@
-<img width="500" height="309" alt="kkotik" src="https://github.com/user-attachments/assets/3bccb5cd-e4fb-42a7-a12c-adb98a78ac94" />
+<img width="1200" height="400" alt="kkotik(1)" src="https://github.com/user-attachments/assets/ee038104-9a5e-4121-9589-294a4ba45657" />
 
 
 # Hey, I'm MERZOST 🐍
