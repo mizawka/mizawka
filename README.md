@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="Неоновая змея и сакура_ МЕРЗОСТЬ сияет(1)" src="https://github.com/user-attachments/assets/3e0e5524-109e-4358-bc90-cf8ea04f203f" />
+<img width="500" height="309" alt="kkotik" src="https://github.com/user-attachments/assets/3bccb5cd-e4fb-42a7-a12c-adb98a78ac94" />
 
 
 # Hey, I'm MERZOST 🐍
