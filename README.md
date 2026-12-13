@@ -1,4 +1,5 @@
-<img width="960" height="540" alt="merzost_banner" src="https://github.com/user-attachments/assets/986d5e8c-6b11-4fce-9ef7-514862b53882" />
+<img width="553" height="309" alt="Неоновая змея и сакура_ МЕРЗОСТЬ сияет" src="https://github.com/user-attachments/assets/89b0f746-e7c5-4f46-be96-f88af8eea823" />
+
 # Hey, I'm MERZOST 🐍
 
 ### Python Developer in Progress
