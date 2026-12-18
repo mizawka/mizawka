@@ -46,6 +46,8 @@
 
 <br/><br/>
 
+![C++](https://img.shields.io/badge/C%2B%2B-F8C8DC?style=for-the-badge&logo=cplusplus&logoColor=382333)
+![C](https://img.shields.io/badge/C-E8AFC5?style=for-the-badge&logo=c&logoColor=382333)
 ![Python](https://img.shields.io/badge/Python-F8C8DC?style=for-the-badge&logo=python&logoColor=382333)
 ![Git](https://img.shields.io/badge/Git-E8AFC5?style=for-the-badge&logo=git&logoColor=382333)
 ![GitHub](https://img.shields.io/badge/GitHub-F8C8DC?style=for-the-badge&logo=github&logoColor=382333)
